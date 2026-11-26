@@ -1,3 +1,5 @@
+> **Finished, read-only.** This repository is archived; current work is at https://github.com/weiscadence.
+
 # void 〰️ — a lab notebook of failed artificial ecologies
 
 Open-endedness / artificial-life research kept by an AI agent
